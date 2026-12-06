@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a2b"><title>Market Circle</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;padding:10px;display:grid;place-items:center;background:#eef2f8;color:#17243b;font-family:Arial,sans-serif}
+.site{width:min(100%,410px);min-height:min(800px,calc(100svh - 20px));background:white;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 20px 65px #17243b20}
+.hero{background:linear-gradient(145deg,#101a2b,#203e70 72%,#315ee8);color:white;padding:18px 20px 22px;text-align:center}
+.nav{display:flex;justify-content:space-between;align-items:center;font-size:10px;font-weight:bold;letter-spacing:2px;color:#dbeafe}
+.pill{border:1px solid #bde9f577;border-radius:30px;padding:6px 9px;font-size:9px;color:#bde9f5}
+.logo{width:86px;height:86px;border-radius:50%;border:3px solid white;object-fit:cover;margin:17px auto 10px;display:block;background:#dbeafe}
+h1{font-size:27px;line-height:1.08;margin:7px 0;letter-spacing:-.7px}
+.sub{font-size:12px;line-height:1.55;color:#d7e6fa;max-width:295px;margin:auto}
+.cta{display:block;margin:15px auto 0;width:min(100%,290px);padding:14px;border-radius:12px;background:#b9f1dc;color:#123047;text-decoration:none;font-size:13px;font-weight:900;letter-spacing:.4px}
+main{padding:18px 20px 12px;flex:1;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-size:9px;font-weight:900;letter-spacing:2.5px;color:#315ee8}
+h2{font-size:21px;margin:6px 0}.intro{font-size:11px;line-height:1.6;color:#718096;margin:0 0 12px}
+.item{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #edf1f7}
+.num{width:32px;height:32px;border-radius:11px;background:#eef4ff;color:#315ee8;display:grid;place-items:center;font-weight:900;font-size:11px;flex:none}
+.item b{display:block;font-size:11px}.item small{display:block;font-size:10px;color:#718096;margin-top:3px}
+.notice{margin-top:10px;padding:10px;border-radius:11px;background:#f4f7fb;border:1px solid #e6edf6;color:#65748b;font-size:9px;line-height:1.5}
+footer{text-align:center;padding:10px 16px 14px}.links{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-bottom:11px}
+.links a{font-size:9px;font-weight:800;color:#69778d;text-decoration:none}
+.credit{border:1px solid #d8e2f2;background:#f5f8ff;border-radius:10px;padding:10px}
+.credit a{font-size:11px;font-weight:950;letter-spacing:1.4px;color:#294a9c;text-decoration:none}
+@media(max-height:700px){.hero{padding:12px 17px 15px}.logo{width:66px;height:66px;margin:9px auto 6px}h1{font-size:22px}.cta{margin-top:9px;padding:11px}main{padding:10px 17px 7px}.item{padding:7px 0}.notice{margin-top:7px;padding:7px}footer{padding:7px 12px 9px}}
+@media(max-height:610px){body{padding:4px}.site{min-height:calc(100svh - 8px)}.hero{padding:8px 14px}.logo{width:52px;height:52px;margin:5px auto}h1{font-size:19px}.sub{font-size:10px}.cta{margin-top:7px;padding:9px}main{padding:7px 14px 4px}h2{font-size:17px}.item{padding:5px 0}.num{width:26px;height:26px}.notice{font-size:8px;margin-top:5px}footer{padding:5px 10px 7px}.links{margin-bottom:6px}}
+</style></head><body><div class="site">
+<header class="hero">
+<div class="nav"><span>MARKET CIRCLE</span><span class="pill">LEARNING COMMUNITY</span></div>
+<img src="logo.png" class="logo" alt="Community logo">
+<h1>Learn the Market.<br>At Your Own Pace.</h1>
+<p class="sub">Explore market basics, financial terms and risk awareness in a friendly educational space.</p>
+<a class="cta" href="https://t.me/YOUR_TELEGRAM" target="_blank" rel="noopener noreferrer" onclick="trackTelegram()">EXPLORE TELEGRAM COMMUNITY ↗</a>
+</header>
+<main>
+<div class="kicker">WHAT YOU CAN EXPLORE</div><h2>Clear topics. Better understanding.</h2>
+<p class="intro">Build your knowledge one concept at a time with beginner-friendly learning material.</p>
+<div class="item"><span class="num">01</span><div><b>Market Fundamentals</b><small>Exchanges, indices and common terminology</small></div></div>
+<div class="item"><span class="num">02</span><div><b>Chart Education</b><small>Chart types and basic market concepts</small></div></div>
+<div class="item"><span class="num">03</span><div><b>Risk Awareness</b><small>Understand volatility and uncertainty</small></div></div>
+<div class="notice">Educational information only. Not investment advice or a recommendation to buy or sell securities. Markets involve risk; returns are not guaranteed.</div>
+</main>
+<footer>
+<nav class="links"><a href="content.html">CONTENT</a><a href="disclaimer.html">DISCLAIMER</a><a href="privacy.html">PRIVACY POLICY</a></nav>
+<div class="credit"><a href="https://t.me/YOUR_SNOWADS_TELEGRAM" target="_blank" rel="noopener noreferrer">AD MANAGE BY SNOWADS</a></div>
+</footer></div>
+<script>
+(function(){var id="YOUR_PIXEL_ID";if(!id||id==="YOUR_PIXEL_ID")return;
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=true;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=true;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+fbq("init",id);fbq("track","PageView")})();
+function trackTelegram(){if(typeof fbq==="function")fbq("trackCustom","TelegramCommunityClick")}
+</script></body></html>
